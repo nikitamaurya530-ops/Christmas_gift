@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Surprise 🎁</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="snow"></div>
+
+    <main class="container">
+        <h1>🎄 Merry Christmas 🎄</h1>
+        <p class="subtitle">A little surprise is waiting for you!</p>
+
+        <div class="gift" id="gift" onclick="openGift()">
+            <div class="gift-lid"></div>
+            <div class="gift-box">
+                <div class="ribbon"></div>
+            </div>
+            <div class="gift-bow">🎀</div>
+        </div>
+
+        <p id="instruction">✨ Click the gift to open ✨</p>
+
+        <div id="message" class="message">
+            <h2>🎅 Merry Christmas! ❤️</h2>
+            <p>
+                May your Christmas be filled with
+                happiness, love and beautiful memories.
+            </p>
+            <h3>🎄 Stay Happy & Keep Smiling! 🎁</h3>
+            <button onclick="resetGift()">Open Again ↻</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
