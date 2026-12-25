@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle, #174c3c, #061b18);
+    color: white;
+    font-family: Georgia, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+    z-index: 2;
+}
+
+h1 {
+    color: #ffd879;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #e8e8e8;
+    margin-bottom: 80px;
+}
+
+.gift {
+    width: 160px;
+    height: 150px;
+    margin: auto;
+    position: relative;
+    cursor: pointer;
+    animation: bounce 2s infinite;
+}
+
+.gift-box {
+    position: absolute;
+    width: 140px;
+    height: 100px;
+    background: #d62828;
+    bottom: 0;
+    left: 10px;
+    border-radius: 5px;
+    box-shadow: 0 12px 25px #0008;
+}
+
+.ribbon {
+    position: absolute;
+    width: 25px;
+    height: 100%;
+    background: #ffd166;
+    left: 57px;
+}
+
+.gift-lid {
+    position: absolute;
+    width: 160px;
+    height: 35px;
+    background: #f04444;
+    top: 15px;
+    left: 0;
+    border-radius: 5px;
+    z-index: 2;
+    transition: 0.8s;
+}
+
+.gift-bow {
+    position: absolute;
+    top: -28px;
+    left: 60px;
+    font-size: 40px;
+    z-index: 3;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+.gift.open .gift-lid {
+    transform: translateY(-75px) rotate(-15deg);
+}
+
+#instruction {
+    margin-top: 35px;
+    color: #ffe6a3;
+}
+
+.message {
+    display: none;
+    margin: 30px auto;
+    max-width: 400px;
+    animation: appear 1s ease;
+}
+
+.message h2 {
+    color: #ffd879;
+    margin-bottom: 15px;
+}
+
+.message p {
+    line-height: 1.7;
+}
+
+.message h3 {
+    margin-top: 15px;
+    color: #ffb7b7;
+}
+
+button {
+    background: #d62828;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: scale(0.7); }
+    to { opacity: 1; transform: scale(1); }
+}
